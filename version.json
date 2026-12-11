@@ -1,5 +1,5 @@
 {
-  "version": "0.6.0",
-  "notes": "M5: Settings (lb or kg, default step, rest timer), ten optional program templates with their own progression rules, sets by percentage, and each exercise's sets and rule in the routine editor",
-  "date": "2026-12-11T19:09:13.839Z"
+  "version": "0.7.0",
+  "notes": "M6: rest timer sound, keep the screen on, back up, restore and CSV export",
+  "date": "2026-12-11T23:07:06.569Z"
 }

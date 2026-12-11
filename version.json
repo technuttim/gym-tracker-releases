@@ -1,5 +1,5 @@
 {
-  "version": "0.4.0",
-  "notes": "Progress: a chart and editable history for each exercise, spark lines on Exercises, and the Progress tab.",
-  "date": "2026-12-11T18:09:14.119Z"
+  "version": "0.5.0",
+  "notes": "M4 Suggestions: the day and its weights are filled in without typing. Swipe an exercise to swap it, add any exercise to today, pick a different day, and pin exercises in a routine. Missing reps twice takes 10% off.",
+  "date": "2026-12-11T18:26:32.742Z"
 }

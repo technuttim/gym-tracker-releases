@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
-  "notes": "Days and routines: the Exercises tab, editing exercises and routines, and adding routines to days, with undo.",
-  "date": "2026-12-11T15:16:37.475Z"
+  "version": "0.4.0",
+  "notes": "Progress: a chart and editable history for each exercise, spark lines on Exercises, and the Progress tab.",
+  "date": "2026-12-11T18:09:14.119Z"
 }

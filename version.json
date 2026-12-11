@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0",
-  "notes": "M4 Suggestions: the day and its weights are filled in without typing. Swipe an exercise to swap it, add any exercise to today, pick a different day, and pin exercises in a routine. Missing reps twice takes 10% off.",
-  "date": "2026-12-11T18:26:32.742Z"
+  "version": "0.5.1",
+  "notes": "Swiping a row to swap works on iPhone. Swap is also on the exercise screen, next to Later and Skip.",
+  "date": "2026-12-11T18:48:00.678Z"
 }

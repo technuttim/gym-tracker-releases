@@ -1,5 +1,5 @@
 {
-  "version": "0.1.0",
-  "notes": "First version: your routines, days and starting weights.",
-  "date": "2026-12-11T03:33:02.406Z"
+  "version": "0.2.0",
+  "notes": "Log a workout: Today, the session screen, Later and Skip, feel ratings that set next time's weight, and a rest timer.",
+  "date": "2026-12-11T14:35:06.254Z"
 }

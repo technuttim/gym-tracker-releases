@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1",
-  "notes": "Swiping a row to swap works on iPhone. Swap is also on the exercise screen, next to Later and Skip.",
-  "date": "2026-12-11T18:48:00.678Z"
+  "version": "0.6.0",
+  "notes": "M5: Settings (lb or kg, default step, rest timer), ten optional program templates with their own progression rules, sets by percentage, and each exercise's sets and rule in the routine editor",
+  "date": "2026-12-11T19:09:13.839Z"
 }
